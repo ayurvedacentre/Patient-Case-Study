@@ -178,11 +178,5 @@ therapy**](https://ayurvedacenter.org/programs/panchakarma-therapy) can
 explore the programme information and discuss suitability with the
 centre's team.
 
-To ask a question or enquire about available services, visit the
-[**Ayurveda Center contact page**](https://ayurvedacenter.org/contact).
+[**Ayurveda Center **](https://ayurvedacenter.org/contact).
 
-*Disclaimer: This article is for general educational purposes and is not
-a substitute for professional medical advice, diagnosis, or treatment.
-Individual experiences and outcomes vary. Ayurvedic therapies are not
-guaranteed cures for osteoarthritis or headaches. Consult qualified
-healthcare professionals before starting or changing any treatment.*
