@@ -170,7 +170,7 @@ in traditional Ayurvedic practices, the first step is to discuss their
 needs with qualified practitioners and understand which options may be
 appropriate.
 
-[**Ayurveda Center**](https://ayurvedacenter.org/) focuses on bringing
+[**Ayurveda Center**](https://ayurvedacenter.org/contact)) focuses on bringing
 traditional Ayurvedic knowledge into a contemporary wellness setting
 through consultations, therapies, and lifestyle-oriented guidance. Those
 interested in learning about traditional [**Panchkarma
