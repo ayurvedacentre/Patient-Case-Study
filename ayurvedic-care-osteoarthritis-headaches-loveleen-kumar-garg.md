@@ -68,7 +68,7 @@ considered approach takes account of each symptom, relevant medical
 history, existing treatment, and any advice already provided by the
 patient's healthcare team.
 
-The aim is to provide individualised guidance---not to promise a
+The aim is to provide individualised guidance not to promise a
 particular result or apply an identical programme to every person.
 
 ## How Ayurveda May Support a Joint-Wellness Routine
@@ -113,8 +113,8 @@ for headache disorders.
 
 ### Shirodhara
 
-Shirodhara is a traditional therapy in which a stream of liquid---often
-oil---is gently poured over the forehead in a controlled manner. Some
+Shirodhara is a traditional therapy in which a stream of liquid often
+oil is gently poured over the forehead in a controlled manner. Some
 people choose it as a relaxation experience. It should not be presented
 as a proven treatment for migraine or other headache conditions.
 
@@ -178,5 +178,4 @@ therapy**](https://ayurvedacenter.org/programs/panchakarma-therapy) can
 explore the programme information and discuss suitability with the
 centre's team.
 
-[**Ayurveda Center **](https://ayurvedacenter.org/contact).
 
